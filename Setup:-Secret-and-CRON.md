@@ -3,12 +3,12 @@ Janitor jobs are only available in your frontend code or via the panel. You can 
 
 **site/config/config.php**
 ```
-'bnomei.janitor.secret' => 'e9fe51f94eadabf54dbf2fbbd57188b9abee436e',
+'bnomei.janitor.secret' => 'e9fe51f94eadabf54',
 ```
 
 **example URL**
 ```
-https://devkit.bnomei.com/plugin-janitor/cleancache/e9fe51f94eadabf54dbf2fbbd57188b9abee436e
+https://devkit.bnomei.com/plugin-janitor/cleancache/e9fe51f94eadabf54
 ```
 
 ## Cronjob with URL Secret
@@ -16,9 +16,9 @@ https://devkit.bnomei.com/plugin-janitor/cleancache/e9fe51f94eadabf54dbf2fbbd571
 You can also use the secret to trigger a job using wget or curl.
 
 ```php
-wget https://devkit.bnomei.com/plugin-janitor/cleancache/e9fe51f94eadabf54dbf2fbbd57188b9abee436e --delete-after
+wget https://devkit.bnomei.com/plugin-janitor/cleancache/e9fe51f94eadabf54 --delete-after
 // or
-curl -s https://devkit.bnomei.com/plugin-janitor/cleancache/e9fe51f94eadabf54dbf2fbbd57188b9abee436e > /dev/null
+curl -s https://devkit.bnomei.com/plugin-janitor/cleancache/e9fe51f94eadabf54 > /dev/null
 ```
 
 ## Cronjob with composer

@@ -24,6 +24,8 @@ curl -s https://devkit.bnomei.com/plugin-janitor/cleancache/e9fe51f94eadabf54 > 
 ## Cronjob with composer
 
 add a new composer script
+
+**composer.json**
 ```json
 {
   "scripts": {

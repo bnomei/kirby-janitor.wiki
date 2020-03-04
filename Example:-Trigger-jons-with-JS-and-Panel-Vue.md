@@ -10,7 +10,7 @@ let janitor = fetch('https://devkit.bnomei.com/api/plugin-janitor/cleancache')
 
 **Kirby Panel Vue**
 
-```vue
+```js
 this.$api.get('plugin-janitor/cleancache')
   .then(response => {
     console.log(response)

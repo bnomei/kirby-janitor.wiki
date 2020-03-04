@@ -15,4 +15,4 @@ This will use the build-in `cleanCache` Job [registered here](https://github.com
 
 | bnomei.janitor.           | Default        | Description               |
 |---------------------------|----------------|---------------------------|
-| label.cooldown | `2000` | in millisecondss. the field allow you to override this as well. |
+| label.cooldown | `2000` | in milliseconds. the field allow you to override this as well. |

@@ -1,6 +1,6 @@
 Kirby 3 Plugin for running jobs.
 
-Highlights:
+## Highlights:
 
 - It is a Panel Button!
 - It has jobs build-in for cleaning the cache, sessions, create zip-backup, open URLs, refresh the current Panel page and more.

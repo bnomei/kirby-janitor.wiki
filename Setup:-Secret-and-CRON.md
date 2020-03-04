@@ -1,5 +1,5 @@
 ## Webhook
-Janitor jobs are only available in your frontend code or via the panel. You can not call the unauthentificated. But you can set a `secret` in your config.php file and call the janitor api URL with that secret. This way you do not need the Kirby API to authenticate.
+Janitor jobs are only available in your frontend code or via the panel. You can not call the api unauthenticated. But you can set a `secret` in your config.php file and call the janitor api URL with that secret. This way you do not need the Kirby API to authenticate.
 
 **site/config/config.php**
 ```

@@ -9,5 +9,6 @@ return [
                 'download' => 'https://raw.githubusercontent.com/bnomei/kirby3-janitor/master/kirby3-janitor-screenshot-1.gif',
             ];
         },
+    ]
 ];
 ```

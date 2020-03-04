@@ -1,0 +1,2 @@
+- [@robinscholz](https://github.com/robinscholz) helped me a great deal with the panel field code. Thanks again! And again for v2!
+- Kirby 2 https://github.com/bnomei/kirby-opener

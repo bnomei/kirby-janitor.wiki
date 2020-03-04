@@ -1,8 +1,28 @@
-- **flushPages** calls `flush()` on kirbys core pages cache.
-- **cleanCache** removes all cache-files from custom caches or plugins.
-- **cleanSessions** triggers garbage collection for Sessions.
-- **flushSessions** removes all session-files.
-- **flushLapse** flushes cache used by [lapse plugin](https://github.com/bnomei/kirby3-lapse).
-- **flushRedisDB** flushes DB used by [redis cache driver plugin](https://github.com/bnomei/kirby3-redis-cachedriver).
-- **reindexAutoID** forces a re-index of the [autoid plugin](https://github.com/bnomei/kirby3-autoid).
-- **backupZip** saves `content` and `site/accounts` to a zip at `site/backups/{TIMESTAMP}.zip` [options](https://github.com/bnomei/kirby3-janitor/blob/master/classes/BackupZipJob.php#L23)
+## Built-in Jobs
+
+### flushPages 
+calls `flush()` on kirbys core pages cache.
+
+### cleanCache
+removes all cache-files from custom caches or plugins.
+
+### cleanSessions
+triggers garbage collection for Sessions.
+
+### flushSessions
+removes all session-files.
+
+## Related to other Plugins
+
+### backupZip 
+saves `content` and `site/accounts` to a zip at `site/backups/{TIMESTAMP}.zip` [options](https://github.com/bnomei/kirby3-janitor/blob/master/classes/BackupZipJob.php#L23)
+
+### flushLapse
+flushes cache used by [lapse plugin](https://github.com/bnomei/kirby3-lapse).
+
+### flushRedisDB
+flushes DB used by [redis cache driver plugin](https://github.com/bnomei/kirby3-redis-cachedriver).
+
+### reindexAutoID 
+forces a re-index of the [autoid plugin](https://github.com/bnomei/kirby3-autoid).
+

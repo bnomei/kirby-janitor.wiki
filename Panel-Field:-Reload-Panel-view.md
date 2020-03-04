@@ -9,6 +9,6 @@ return [
                 'reload' => true, // will trigger JS location.reload in panel
             ];
         },
-    ]
+    ],
 ];
 ```

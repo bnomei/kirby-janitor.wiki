@@ -9,6 +9,6 @@ return [
                 'href' => 'https://github.com/bnomei/kirby3-janitor',
             ];
         },
-    ]
+    ],
 ];
 ```

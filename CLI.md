@@ -40,6 +40,21 @@ Closing zip...
 200
 ```
 
+**pre-generate all thumbs**
+```
+janitor thumbs
+
+Pages: 57
+Languages: 2
+Rendering...
+======================================================================> 100%
+Jobs found: 560
+======================================================================> 100%
+Thumbs created: 560
+Duration in seconds: 153
+200
+```
+
 ### Examples
 
 Examples based on the [jobs defined for unittests](https://github.com/bnomei/kirby3-janitor/blob/master/tests/site/config/config.php) from this plugin:

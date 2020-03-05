@@ -17,6 +17,9 @@ removes all session-files.
 ### backupZip 
 saves `content` and `site/accounts` to a zip at `site/backups/{TIMESTAMP}.zip` [options](https://github.com/bnomei/kirby3-janitor/blob/master/classes/BackupZipJob.php#L23)
 
+### thumbs 
+renders all pages (with multi-language support) and generates all thumbs from their *.job files.
+
 ### flushLapse
 flushes cache used by [lapse plugin](https://github.com/bnomei/kirby3-lapse).
 

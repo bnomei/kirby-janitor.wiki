@@ -1,0 +1,1 @@
+You have multiple choices how to per-generate thumbs with Janitor. Keep in mind that generating thumbs may take a long time and most webservers have a 30sec timeout for PHP. But this limit does not apply if you use the Janitor via the CLI, CLI+CRON or limit the scope for what it should generate thumbs.

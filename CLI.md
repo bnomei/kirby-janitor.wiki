@@ -27,7 +27,7 @@ Usage: janitor
 ...
  ```
 
-### Example: Built-in Job Backupzip
+### Example: Built-in Jobs
 
 **create zip with backup of accounts and content**
 ```

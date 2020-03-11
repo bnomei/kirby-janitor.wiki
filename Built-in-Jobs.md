@@ -16,7 +16,7 @@ removes all session-files.
 saves `content` and `site/accounts` to a zip at `site/backups/{TIMESTAMP}.zip` [options](https://github.com/bnomei/kirby3-janitor/blob/master/classes/BackupZipJob.php#L23)
 
 ### thumbs 
-renders all pages (with multi-language support) and generates all thumbs from their *.job files by default. But it can be used for [generating thumbs on file upload]() as well.
+renders all pages (with multi-language support) and generates all thumbs from their *.job files by default. But it can be used for [generating thumbs on file upload](https://github.com/bnomei/kirby3-janitor/wiki/Example:-Pre-generate-Thumbs) as well.
 
 ## Related to other Plugins
 

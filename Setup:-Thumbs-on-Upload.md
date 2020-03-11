@@ -4,7 +4,7 @@ You have multiple choices how to per-generate thumbs with Janitor. Keep in mind 
 
 You just need to set the config `thumbsOnUpload` to `true` like this and Janitor will take care of the rest.
 
-**/site/config/config.php
+**/site/config/config.php**
 ```php
 return [
     // other options

@@ -40,7 +40,6 @@ return function($file) {
 return [
     // other options
     'file.create:after' => require 'hooks-file.php',
-    'file.replace:after' => require 'hooks-file.php',
     'file.update:after' => require 'hooks-file.php',
 ];
 ```

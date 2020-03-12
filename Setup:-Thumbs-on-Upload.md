@@ -32,7 +32,7 @@ return function($file) {
         }
     }
 }
-``
+```
 
 **/site/config/config.php**
 ```php

@@ -16,9 +16,10 @@ return [
 
 > ⚠️ Janitor will create thumbs based on the **html render output** of the files parent page. If you want to pre-render just a few specific sizes or when using Kirby as a headless CMS and you do _not_ have html render output consider [reading this forum post](https://forum.getkirby.com/t/generating-thumbs-on-upload/12514/2?u=bnomei).
 
-**/site/config/config.php**
+**/site/config/hooks-file.php**
 ```php
-'file.create:after' => function($file) {
+<?php
+return function($file) {
     if($file->isResizable()) {
         $widths = option('thumbs.srcset.default', [320, 1200]);
         foreach($widths as $width) {
@@ -31,6 +32,17 @@ return [
         }
     }
 }
+``
+
+**/site/config/config.php**
+```php
+<?php
+return [
+    // other options
+    'file.create:after' => require 'hooks-file.php',
+    'file.replace:after' => require 'hooks-file.php',
+    'file.update:after' => require 'hooks-file.php',
+];
 ```
 
 ## Settings

@@ -33,6 +33,34 @@ $json = janitor('aweSomeItCouldBe', $page, 'ルパン三世', true);
 // array [status=>200, label=>title and data]
 ```
 
+### Working with Page-Objects in 'draft'-mode
+
+If you need a Janitor button on a page draft you need a little trick since a draft can not be found using the `page()`-helper and thus hidden.
+
+```yaml
+  janitor:
+    type: janitor
+    label: Awesome
+    progress: Awesome...
+    job: buttonOnADraft
+    data : '{{ page.id }}'
+```
+
+```php
+'bnomei.janitor.jobs' => [
+    'buttonOnADraft' => function (Kirby\Cms\Page $page = null, string $data = null) {
+        // $page => null, since its a draft
+        // $data => this is the page.id from the data query
+        $draft = site()->index(true)->findByID($data); 
+        return [
+            'status' => 200,
+            'label' => $draft->title(),
+        ];
+    },
+]
+```
+
+
 ## New Custom Jobs from Classes
 
 Since this is a bit more advanced it got its own wiki page. [Check it out](https://github.com/bnomei/kirby3-janitor/wiki/HowTo:-Jobs-from-Classes) if know your way around Janitor and PHP Classes.

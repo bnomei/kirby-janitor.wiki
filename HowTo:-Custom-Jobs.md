@@ -35,7 +35,7 @@ $json = janitor('aweSomeItCouldBe', $page, 'ルパン三世', true);
 
 ### Working with Page-Objects in 'draft'-mode
 
-If you need a Janitor button on a page draft you need a little trick since a draft can not be found using the `page()`-helper and thus hidden.
+If you need a Janitor button on a page draft you need a little trick since a draft can not be found using the `page()`-helper and thus hidden. This one is for you @vauvarin.
 
 ```yaml
   janitor:

@@ -17,9 +17,11 @@ saves `content` and `site/accounts` to a zip at `site/backups/{TIMESTAMP}.zip` [
 
 ### render 
 renders all pages (with multi-language support) and generates all thumbs from their *.job files by default.
+Render all pages `janitor('render')` or just a single page `janitor('render', $page, 'page')`.
 
 ### thumbs 
 process all existing *.job files to create thumbs. Use this for [generating thumbs on file upload](https://github.com/bnomei/kirby3-janitor/wiki/Setup:-Thumbs-on-Upload) as well.
+Thumbs for all pages `janitor('thumbs')` or just those of a single page `janitor('thumbs', $page, 'page')`.
 
 
 ## Related to other Plugins

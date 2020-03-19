@@ -42,12 +42,17 @@ Closing zip...
 
 **pre-generate all thumbs**
 ```
-janitor thumbs
+janitor render
 
 Pages: 57
 Languages: 2
 Rendering...
 ======================================================================> 100%
+```
+
+```
+janitor thumbs
+
 Jobs found: 560
 ======================================================================> 100%
 Thumbs created: 560

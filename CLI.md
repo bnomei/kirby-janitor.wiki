@@ -48,6 +48,8 @@ Pages: 57
 Languages: 2
 Rendering...
 ======================================================================> 100%
+Duration in seconds: 54
+200
 ```
 
 ```
@@ -56,7 +58,7 @@ janitor thumbs
 Jobs found: 560
 ======================================================================> 100%
 Thumbs created: 560
-Duration in seconds: 153
+Duration in seconds: 100
 200
 ```
 

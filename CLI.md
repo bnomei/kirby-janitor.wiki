@@ -6,6 +6,7 @@ You can use it with an *alias* like this:
 ```
 cd your/project/folder/root
 alias janitor='php site/plugins/kirby3-janitor/janitor'
+alias janitor2g='php -d memory_limit=2G site/plugins/kirby3-janitor/janitor'
 janitor --help
 ```
 

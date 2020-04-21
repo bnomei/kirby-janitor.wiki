@@ -1,4 +1,4 @@
-```
+```yaml
 janitor:
   type: janitor
   icon: refresh

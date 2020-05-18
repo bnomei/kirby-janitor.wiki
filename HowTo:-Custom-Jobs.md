@@ -60,7 +60,7 @@ If you need a Janitor button on a page draft you need a little trick since a dra
 ]
 ```
 
-> TIP: since `site()->index(true)` might not be very performant consider using `data : '{{ page.parent.id }}#{{ page.id }}'` and `page(explode('#', $data)[0])->findByID(explode('#', $data)[1])`.
+> TIP: since `site()->index(true)` might not be very performant consider using `data : '{{ page.parent.id }}#{{ page.id }}'` and `page(explode('#', $data)[0])->findPageOrDraft(explode('#', $data)[1])`.
 
 
 ## New Custom Jobs from Classes

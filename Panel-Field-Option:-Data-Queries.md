@@ -16,3 +16,5 @@ janitor_query:
     ];
 },
 ```
+
+> TIP: this can used to create [buttons on pages in draft mode](https://github.com/bnomei/kirby3-janitor/wiki/HowTo:-Custom-Jobs#working-with-page-objects-in-draft-mode).

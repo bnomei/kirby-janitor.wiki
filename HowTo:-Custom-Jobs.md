@@ -75,4 +75,4 @@ If you allready have a list of callbacks you want to register you can use the `e
 | bnomei.janitor.           | Default        | Description               |
 |---------------------------|----------------|---------------------------|
 | jobs | `array of classnames or callbacks` | array of `['key' => function() { return []; } ]` |
-| jobs.extends | `[]` | array of names to other job definitions. example: `['bvdputte.kirbyqueue.queues']` |
+| jobs-extends | `[]` | array of names to other job definitions. example: `['bvdputte.kirbyqueue.queues']` |

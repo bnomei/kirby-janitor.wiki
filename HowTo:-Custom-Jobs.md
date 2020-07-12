@@ -42,19 +42,21 @@ If you need a Janitor button on a page draft you need a little trick since a dra
     type: janitor
     label: Awesome
     progress: Awesome...
-    job: buttonOnADraft
+    job: buttonOnADraftOrPage
     data : '{{ page.id }}'
 ```
 
 ```php
 'bnomei.janitor.jobs' => [
-    'buttonOnADraft' => function (Kirby\Cms\Page $page = null, string $data = null) {
-        // $page => null, since its a draft
+    'buttonOnADraftOrPage' => function (Kirby\Cms\Page $page = null, string $data = null) {
+        // $page => might be null, if it is a draft
         // $data => this is the page.id from the data query
-        $draft = site()->index(true)->findByID($data); 
+        if ($page === null) {
+            $page = site()->index(true)->findByID($data); 
+        }
         return [
             'status' => 200,
-            'label' => $draft->title(),
+            'label' => $page->title(),
         ];
     },
 ]
@@ -66,7 +68,7 @@ A) the [Bolt plugin](https://github.com/bnomei/kirby3-bolt) to skip using `site-
 - forward `data: '{{ page.diruri }}'`
 - retrieve with `$page = bolt($data);` 
 
-B) use [Autoid Plugin](https://github.com/bnomei/kirby3-autoid) (can use Bolt plugin automatically) if you can make use of the autoid somewhere else (references etc)
+B) use [Autoid Plugin](https://github.com/bnomei/kirby3-autoid) (can use Bolt plugin automatically) if you can make use of the autoid for references etc.
 - forward `data: '{{ page.autoid }}'`
 - retrieve with `$page = autoid($data);` 
 

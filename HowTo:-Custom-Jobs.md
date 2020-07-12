@@ -60,7 +60,15 @@ If you need a Janitor button on a page draft you need a little trick since a dra
 ]
 ```
 
-> TIP: since `site()->index(true)` might not be very performant consider using `data : '{{ page.parent.id }}#{{ page.id }}'` and `page(explode('#', $data)[0])->findPageOrDraft(explode('#', $data)[1])`.
+> TIP: since `site()->index(true)` might not be very performant consider using `data : '{{ page.parent.id }}#{{ page.id }}'` and `page(explode('#', $data)[0])->findPageOrDraft(explode('#', $data)[1])`. Alternatively use...
+
+A) the [Bolt plugin](https://github.com/bnomei/kirby3-bolt) to skip using `site->index`
+- forward `data: '{{ page.diruri }}'`
+- retrieve with `$page = bolt($data);` 
+
+B) use [Autoid Plugin](https://github.com/bnomei/kirby3-autoid) (can use Bolt plugin automatically) if you can make use of the autoid somewhere else (references etc)
+- forward `data: '{{ page.autoid }}'`
+- retrieve with `$page = autoid($data);` 
 
 
 ## New Custom Jobs from Classes

@@ -56,7 +56,7 @@ If you need a Janitor button on a page draft you need a little trick since a dra
         }
         return [
             'status' => 200,
-            'label' => $page->title(),
+            'label' => $page->title()->value(), // or $page->title().''
         ];
     },
 ]

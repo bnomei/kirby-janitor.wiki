@@ -24,7 +24,7 @@ fields:
 **site/config/config.php**
 ```php
 return [
-    'bnomei.janitor.jobs.extends' => [
+    'bnomei.janitor.jobs-extends' => [
         'space.invaders.jobs', // name of plugin option
     ],
     // rest of config

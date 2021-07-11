@@ -7,7 +7,7 @@ return [
             return [
                 'status' => 200,
                 'label' => 'Fetched. Click to Copy.',
-                'clipboard' => 'Janitor',
+                'clipboard' => !empty($data) ? $data : 'Janitor',
             ];
         },
     ],

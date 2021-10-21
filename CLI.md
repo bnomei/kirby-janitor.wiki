@@ -23,10 +23,19 @@ Usage: janitor
 [-h, --help] 
 [-k kirby, --kirby kirby (default: /)] 
 [-l, --list] 
-[-v, --verbose] 
+[-v, --verbose]
+[-t, --tinker] 
+[-d, --down]
+[-u, --up]
 [job]
 ...
- ```
+```
+
+### Tinker, Maintenance up and down
+
+- `janitor --tinker` will start a very simple REPL session.
+- `janitor --down` will put your frontend in maintenance mode. Panel will still be usable.
+- `janitor --up` will stop the maintenance mode.
 
 ### Example: Built-in Jobs
 

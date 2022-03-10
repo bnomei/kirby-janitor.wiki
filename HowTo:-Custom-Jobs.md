@@ -78,7 +78,7 @@ B) use [Autoid Plugin](https://github.com/bnomei/kirby3-autoid) (can use Bolt pl
 Since this is a bit more advanced it got its own wiki page. [Check it out](https://github.com/bnomei/kirby3-janitor/wiki/HowTo:-Jobs-from-Classes) if know your way around Janitor and PHP Classes.
 
 ## Existing Jobs
-If you allready have a list of callbacks you want to register you can use the `extends` option like this. Example: `'bnomei.janitor.jobs.extends' => ['bvdputte.kirbyqueue.queues']` will load all classnames or callbacks defined in `option('bvdputte.kirbyqueue.queues')` as well.
+If you allready have a list of callbacks you want to register you can use the `jobs-extends` option like this. Example: `'bnomei.janitor.jobs-extends' => ['bvdputte.kirbyqueue.queues']` will load all classnames or callbacks defined in `option('bvdputte.kirbyqueue.queues')` as well.
 
 ## Settings
 

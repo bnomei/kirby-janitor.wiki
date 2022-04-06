@@ -27,7 +27,7 @@ Usage: janitor
 [-t, --tinker] 
 [-d, --down]
 [-u, --up]
-[-q --quiet]
+[-q, --quiet]
 [job]
 ...
 ```

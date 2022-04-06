@@ -6,6 +6,9 @@ calls `flush()` on kirbys core pages cache.
 ### cleanCache
 removes all cache-files from custom caches or plugins.
 
+### cleanContent
+cleans content files in removing all data that does not have a field setup in blueprint. based on @texnixe [cookbook](https://getkirby.com/docs/cookbook/extensions/content-file-cleanup)
+
 ### cleanSessions
 triggers garbage collection for Sessions.
 

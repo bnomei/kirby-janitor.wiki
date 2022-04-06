@@ -13,3 +13,5 @@ return [
     ],
 ];
 ```
+
+This plugin using the [Clipboard API](https://developer.mozilla.org/en-US/docs/Web/API/Clipboard_API#interfaces) and that will only work in a secure context - i.e. HTTPS active or localhost (not local domain, actual `localhost`).

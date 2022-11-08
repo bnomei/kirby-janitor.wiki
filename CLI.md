@@ -51,6 +51,8 @@ Closing zip...
 200
 ```
 
+> folder might be `site/backups` but actually depends on where your account folder is for technical reasons.
+
 **pre-generate all thumbs**
 ```
 janitor render
